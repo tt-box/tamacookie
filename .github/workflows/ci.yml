@@ -164,13 +164,13 @@ jobs:
 
       # Chemins du SARIF relatifs à la racine du dépôt (%SRCROOT%) : rien à réécrire. Une catégorie par module.
       - name: SARIF :core
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
           sarif_file: detekt/core/build/reports/detekt/detekt.sarif
           category: detekt-core
 
       - name: SARIF :app
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
           sarif_file: detekt/app/build/reports/detekt/detekt.sarif
           category: detekt-app
